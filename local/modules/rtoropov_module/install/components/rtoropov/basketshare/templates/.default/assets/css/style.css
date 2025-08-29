@@ -1,0 +1,96 @@
+.basketshare_button_wrapper {
+	margin-bottom: 20px;
+}
+
+.basketshare_button_wrapper a {
+	text-decoration: none;
+	display: inline-block;
+	color: #fff;
+	background: #024dbc;
+	padding-left: 30px;
+	padding-right: 30px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	font-weight: bold;
+	border-radius: 5px;
+}
+
+.basketshare_popup_wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0,0,0,0.5);
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.5s all;
+    z-index: 9999;
+}
+
+.basketshare_popup_wrapper.active { 
+    opacity: 1; 
+    pointer-events: all; 
+    transition: 0.5s all;
+}
+
+.basketshare_popup {
+    position: absolute;
+    top: calc(50% - 100px);
+    left: calc(50% - 200px);
+    background: #fff;
+    width: 450px;
+    padding: 25px;
+    transition: 0.5s all;
+}
+
+.basketshare_popup_close {
+	cursor: pointer;
+	position: absolute;
+	top: 0;
+	right: 10px;
+    font-size: 30px;
+}
+
+.basketshare_popup_title {
+	font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.basketshare_popup_form .basketshare_popup_input_wrapper:first-child {
+	float: left;
+}
+
+.basketshare_popup_form .basketshare_popup_input_wrapper:last-child {
+	float: right;
+}
+
+.basketshare_popup_copy {
+	text-decoration: none;
+	display: inline-block;
+	color: #fff;
+	background: #024dbc;
+	padding-left: 20px;
+	padding-right: 20px;
+	padding-top: 7px;
+	padding-bottom: 7px;
+	font-weight: bold;
+	border-radius: 5px;
+	font-size: 12px;
+}
+
+.basketshare_input {
+	width: 270px;
+    box-sizing: border-box;
+    height: 32px;
+    background: #eff2f3;
+    border-radius: 5px;
+    border: 1px solid #000;
+    display: inline-block;
+    padding-left: 15px;
+}
+
+.basketshare_popup_form {
+	margin-top: 20px;
+}
